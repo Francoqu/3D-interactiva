@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escena 3D Interactiva - Three.js</title>
+    <style>
+      html, body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #0b0f1a;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      }
+
+      #hud {
+        position: fixed;
+        left: 12px;
+        top: 12px;
+        padding: 10px 12px;
+        background: rgba(0,0,0,0.45);
+        color: #fff;
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 10px;
+        backdrop-filter: blur(6px);
+        z-index: 2;
+        max-width: 360px;
+      }
+
+      #hud h1 {
+        font-size: 14px;
+        margin: 0 0 6px 0;
+        font-weight: 600;
+      }
+
+      #hud p {
+        font-size: 12px;
+        margin: 0;
+        opacity: 0.9;
+        line-height: 1.35;
+      }
+
+      canvas { display: block; }
+    </style>
+  </head>
+  <body>
+    <div id="hud">
+      <h1>Three.js: Escultura/Tótem 3D</h1>
+      <p>
+        Rotación continua + luces mixtas (Ambient + Directional + Point).<br/>
+        Redimensiona la ventana para ver el ajuste de cámara.
+      </p>
+    </div>
+
+    <!-- main.js como módulo ES6 -->
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
